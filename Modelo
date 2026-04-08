@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Descubre Málaga con una estancia única: elige entre el corazón cultural del Centro Histórico o la calma junto al mar en El Palo. Reserva directo, sin comisiones.">
+  <title>Apartamentos en Málaga | Viviendo el Centro Histórico o la Playa de El Palo</title>
+  <script src="[cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Lato:wght@400;700&display=swap)" rel="stylesheet">
+  <style>
+    body { font-family: 'Lato', sans-serif; color:#333; }
+    h1, h2 { font-family: 'Playfair Display', serif; }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- HEADER -->
+  <header class="flex justify-between items-center px-6 py-4 bg-white shadow-md fixed w-full z-10">
+    <h1 class="text-2xl font-bold text-[#0077B6]">Vivir Málaga</h1>
+    <nav class="hidden md:flex space-x-6">
+      <a href="#centro" class="hover:text-[#0077B6]">Centro Histórico</a>
+      <a href="#elpalo" class="hover:text-[#0077B6]">El Palo</a>
+      <a href="#galeria" class="hover:text-[#0077B6]">Galería</a>
+      <a href="#comodidades" class="hover:text-[#0077B6]">Comodidades</a>
+      <a href="#reserva" class="bg-[#D97941] text-white px-4 py-2 rounded-md hover:bg-[#b75f27]">Reserva ahora</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="h-screen flex flex-col justify-center items-center text-center bg-cover bg-center" style="background-image:url('hero-malaga.jpg');">
+    <div class="bg-black bg-opacity-40 p-6 rounded-lg">
+      <h1 class="text-4xl md:text-6xl text-white font-bold mb-4">Vive Málaga a tu manera</h1>
+      <p class="text-white mb-6">Dos experiencias únicas: el alma cultural del centro o la calma del mar en El Palo.</p>
+      <div class="space-x-4">
+        <a href="#centro" class="bg-[#0077B6] text-white px-6 py-3 rounded-md hover:bg-[#005f91]">Descubre el Centro Histórico</a>
+        <a href="#elpalo" class="bg-[#D97941] text-white px-6 py-3 rounded-md hover:bg-[#b75f27]">Relájate en El Palo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- APARTAMENTO CENTRO HISTÓRICO -->
+  <section id="centro" class="flex flex-col md:flex-row items-center py-16 px-8 bg-[#F4E1B3]">
+    <img src="centro-historico.jpg" alt="Apartamento en el Centro Histórico de Málaga" class="w-full md:w-1/2 rounded-lg shadow-lg mb-6 md:mb-0 md:mr-8">
+    <div class="md:w-1/2">
+      <h2 class="text-3xl mb-4 text-[#0077B6]">En el corazón de Málaga: cultura, historia y vida</h2>
+      <p class="mb-6">Despierta con el sonido de la ciudad más vibrante del Mediterráneo. Nuestro apartamento del <strong>Centro Histórico</strong> te coloca a pasos del <strong>Museo Picasso</strong>, la <strong>Calle Larios</strong> y los bares con más encanto. Ideal para quienes buscan sentir el pulso cultural y disfrutar la noche malagueña.</p>
+      <a href="#reserva" class="bg-[#0077B6] text-white px-6 py-3 rounded-md hover:bg-[#005f91]">Reserva en el Centro Histórico</a>
+    </div>
+  </section>
+
+  <!-- APARTAMENTO EL PALO -->
+  <section id="elpalo" class="flex flex-col md:flex-row-reverse items-center py-16 px-8 bg-white">
+    <img src="el-palo.jpg" alt="Apartamento frente al mar en El Palo, Málaga" class="w-full md:w-1/2 rounded-lg shadow-lg mb-6 md:mb-0 md:ml-8">
+    <div class="md:w-1/2">
+      <h2 class="text-3xl mb-4 text-[#D97941]">Donde el mar marca el ritmo de tus días</h2>
+      <p class="mb-6">Si cierras los ojos, escucharás las olas y el chisporroteo del espeto. En <strong>El Palo</strong>, la esencia marinera de Málaga te invita a desconectar. Nuestro apartamento frente a la playa combina comodidad, luz y autenticidad: desayunos con vistas al mar y paseos al atardecer.</p>
+      <a href="#reserva" class="bg-[#D97941] text-white px-6 py-3 rounded-md hover:bg-[#b75f27]">Reserva tu refugio junto al mar</a>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section id="galeria" class="py-16 px-8 bg-[#F4E1B3] text-center">
+    <h2 class="text-3xl text-[#0077B6] mb-8">Galería</h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+      <img src="foto1.jpg" class="rounded-lg shadow-lg">
+      <img src="foto2.jpg" class="rounded-lg shadow-lg">
+      <img src="foto3.jpg" class="rounded-lg shadow-lg">
+      <img src="foto4.jpg" class="rounded-lg shadow-lg">
+      <img src="foto5.jpg" class="rounded-lg shadow-lg">
+      <img src="foto6.jpg" class="rounded-lg shadow-lg">
+    </div>
+  </section>
+
+  <!-- COMODIDADES -->
+  <section id="comodidades" class="py-16 px-8 bg-white text-center">
+    <h2 class="text-3xl text-[#D97941] mb-8">Pensado para tu confort</h2>
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+      <p>💨 Aire acondicionado</p>
+      <p>📶 WiFi de alta velocidad</p>
+      <p>🍳 Cocina equipada</p>
+      <p>📺 Smart TV</p>
+      <p>🛏️ Sábanas suaves</p>
+      <p>🚆 Cerca de transporte público</p>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section id="reserva" class="bg-[#0077B6] text-white py-20 text-center">
+    <h2 class="text-4xl font-semibold mb-6">Tu escapada ideal te espera en Málaga</h2>
+    <a href="#" class="bg-[#D97941] px-8 py-4 rounded-md text-lg hover:bg-[#b75f27]">Reserva ahora</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-100 py-6 text-center text-sm text-gray-600">
+    <p>© 2024 Vivir Málaga • info@vivirmalaga.com</p>
+    <p>🇪🇸 Español | 🇬🇧 English</p>
+  </footer>
+
+</body>
+</html>
